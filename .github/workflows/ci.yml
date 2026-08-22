@@ -1,4 +1,4 @@
-name: CI
+nname: CI
 
 on:
   push:
@@ -12,11 +12,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
-    - name: Instalar dependencias
-      run: echo "Instalando dependencias (simulado)..."
-    - name: Ejecutar pruebas
-      run: echo "Pruebas ejecutadas exitosamente (simulado)..."
+    - name: Simulando compilación (Build)
+      run: echo "✅ Código compilado exitosamente (simulado)..."
+    - name: Simulando pruebas automatizadas
+      run: echo "✅ Todas las pruebas unitarias pasaron (simulado)..."
     - name: Despliegue simulado
       run: echo "🚀 Despliegue exitoso - Todo listo para producción"
-
-      Agrega pipeline CI básico
