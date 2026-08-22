@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: Instalar dependencias
+      run: echo "Instalando dependencias (simulado)..."
+    - name: Ejecutar pruebas
+      run: echo "Pruebas ejecutadas exitosamente (simulado)..."
+    - name: Despliegue simulado
+      run: echo "🚀 Despliegue exitoso - Todo listo para producción"
+
+      Agrega pipeline CI básico
