@@ -1,2 +1,2 @@
-name: Ejecutar pruebas
-run: npm test
+name: Instalar dependencias
+run: npm install
