@@ -11,10 +11,23 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
-    - name: Simulando compilación (Build)
-      run: echo "Código compilado exitosamente (simulado)..."
-    - name: Simulando pruebas automatizadas
-      run: echo "Todas las pruebas unitarias pasaron (simulado)..."
-    - name: Despliegue simulado
-      run: echo "Despliegue exitoso - Todo listo para producción"
+      # 1. Descarga el código del repositorio
+      - uses: actions/checkout@v4
+
+      # 2. Instala Node.js (versión 20 LTS)
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # 3. Instalar dependencias (npm install)
+      - name: Instalar dependencias
+        run: npm install
+
+      # 4. Ejecutar pruebas (npm test)
+      - name: Ejecutar pruebas
+        run: npm test
+
+      # 5. Despliegue simulado
+      - name: Despliegue simulado
+        run: echo "🚀 Despliegue exitoso - Todo listo para producción"
